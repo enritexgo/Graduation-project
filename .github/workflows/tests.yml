@@ -1,7 +1,10 @@
 name: Go
 
-on: [push]
-
+on:
+  push:
+    branches-ignore:
+      - main
+      
 jobs:
   build:
     runs-on: ubuntu-latest
